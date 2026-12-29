@@ -2,7 +2,10 @@
 
 A full-stack e-commerce application developed between July
 and August 2025 as an independent software engineering
-learning project.
+learning project based on the Roadmap.sh backend learning path.
+
+**Original assignment:**
+[E-Commerce API](https://roadmap.sh/projects/ecommerce-api)
 
 The project explores full-stack development, relational
 databases, containerization, authentication, and
